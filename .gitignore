@@ -6,3 +6,23 @@ google-oauth*.json
 *.oauth-token.json
 google-reviews-cache.json
 
+# Private configuration, backups, credentials and runtime data.
+private/
+zentdigital-env.php
+zentdigital-env.php.*
+!.env.example
+*.log
+error_log
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+service-account*.json
+*token*.json
+*cache*.json
+.zent-google-*
+*.sql
+*.bak
+*.backup
+

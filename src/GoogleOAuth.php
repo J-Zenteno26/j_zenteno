@@ -2,11 +2,7 @@
 
 declare(strict_types=1);
 
-$privateEnv = dirname(__DIR__, 2) . '/private/zentdigital-env.php';
-
-if (is_file($privateEnv)) {
-    require_once $privateEnv;
-}
+require_once __DIR__ . '/PrivateConfig.php';
 final class GoogleOAuth
 {
     public const AUTHORIZATION_ENDPOINT = 'https://accounts.google.com/o/oauth2/v2/auth';
@@ -304,8 +300,11 @@ final class GoogleOAuth
 
     private static function environment(string $name): string
     {
-        $value = getenv($name);
-        return is_string($value) ? trim($value) : '';
+        try {
+            return PrivateConfig::get($name);
+        } catch (Throwable) {
+            self::fail('La configuración privada no está disponible.', 503);
+        }
     }
 
     /** @return array{0:string,1:string} */

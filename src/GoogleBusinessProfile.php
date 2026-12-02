@@ -2,6 +2,8 @@
 
 declare(strict_types=1);
 
+require_once __DIR__ . '/PrivateConfig.php';
+
 final class GoogleBusinessProfileException extends RuntimeException
 {
 }
@@ -676,8 +678,7 @@ final class GoogleBusinessProfile
 
     private static function environment(string $name): string
     {
-        $value = getenv($name);
-        return is_string($value) ? trim($value) : '';
+        return PrivateConfig::get($name);
     }
 
     private static function positiveIntegerEnvironment(string $name, int $default): int

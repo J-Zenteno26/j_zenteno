@@ -1,0 +1,28 @@
+:root {
+  --color-primary:#6B5B7B;
+  --color-accent:#F2C14E;
+  --color-paper:#F5F2EA;
+  --color-ink:#2B2B2E;
+  --color-muted:#655F68;
+  --color-border:#D0C8CB;
+  --color-primary-dark:#50445D;
+  --color-primary-light:#DAD1E1;
+  --font-brand:'Baloo 2','Arial Rounded MT Bold',system-ui,sans-serif;
+  --font-body:'DM Sans',system-ui,sans-serif;
+  --weight-brand:800;
+  --weight-heading:500;
+  --weight-body:400;
+  --radius-surface:4px;
+  --radius-button:999px;
+  --layout-max-width:1440px;
+  --layout-gutter:clamp(20px,5vw,96px);
+  --section-space:clamp(64px,9vw,144px);
+  --space-xs:8px;
+  --space-sm:16px;
+  --space-md:24px;
+  --space-lg:48px;
+  --space-xl:96px;
+  --transition-fast:180ms ease;
+  --transition-normal:300ms ease;
+  --transition-slow:600ms ease
+}

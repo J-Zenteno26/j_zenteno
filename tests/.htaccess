@@ -1,0 +1,2 @@
+# Do not serve test runners through Apache/Hostinger.
+Require all denied

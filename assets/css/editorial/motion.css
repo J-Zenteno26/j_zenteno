@@ -1,0 +1,36 @@
+@media(prefers-reduced-motion:no-preference) {
+  .motion-ready .hero-copy {
+    animation:hero-enter .75s cubic-bezier(.22,.7,.2,1) both
+  }
+  .motion-ready [data-reveal].pending {
+    opacity:0;
+    transform:translateY(14px);
+    transition:opacity .55s ease,transform .55s ease
+  }
+  .motion-ready [data-reveal].pending:focus-within {
+    opacity:1;
+    transform:none
+  }
+  @keyframes hero-enter {
+    from {
+      opacity:0;
+      transform:translateY(10px)
+    }
+    to {
+      opacity:1;
+      transform:none
+    }
+  }
+}
+@media(prefers-reduced-motion:reduce) {
+  html {
+    scroll-behavior:auto
+  }
+  *,*::before,*::after {
+    animation:none!important;
+    transition:none!important
+  }
+  .motion-toggle,.geometry-toggle {
+    display:none!important
+  }
+}

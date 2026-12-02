@@ -1,0 +1,30 @@
+.shell {
+  width:100%;
+  max-width:var(--layout-max-width);
+  padding-inline:var(--layout-gutter);
+  margin-inline:auto;
+  min-width:0
+}
+.section {
+  padding-block:var(--section-space)
+}
+.section-intro {
+  display:grid;
+  gap:18px;
+  align-content:start;
+  min-width:0
+}
+.section-intro>p:not(.eyebrow) {
+  max-width:42ch;
+  font-size:clamp(1rem,1.5vw,1.25rem)
+}
+.editorial-split {
+  display:grid;
+  gap:clamp(36px,7vw,100px);
+  align-items:start
+}
+@media(min-width:768px) {
+  .editorial-split {
+    grid-template-columns:minmax(0,5fr) minmax(0,7fr)
+  }
+}
