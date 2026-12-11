@@ -26,6 +26,7 @@
 <link rel="stylesheet" href="/assets/css/editorial/home.css?v=6">
 <link rel="stylesheet" href="/assets/css/editorial/motion.css?v=2">
 <link rel="stylesheet" href="/assets/css/editorial/projects.css?v=4">
+<link rel="stylesheet" href="/assets/css/editorial/in-progress.css?v=1">
 <?php else: ?>
 <link rel="stylesheet" href="/assets/css/editorial/pages.css?v=1">
 <?php endif; ?>
