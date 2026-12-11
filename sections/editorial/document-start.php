@@ -30,7 +30,14 @@
 <link rel="stylesheet" href="/assets/css/editorial/pages.css?v=1">
 <?php endif; ?>
 <?php if ($pageKind !== 'legal'): ?>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5J3SB63C');</script>
+<!-- Google Analytics 4 · ZentDigital -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L2JLJVK7EK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-L2JLJVK7EK');
+</script>
 <?php endif; ?>
 <?php if ($pageKind === 'home'): ?>
 <script defer src="/assets/js/animations/network.js?v=2"></script>
@@ -43,5 +50,4 @@
 <?php endforeach; ?>
 </head>
 <body class="zd-editorial">
-<?php if ($pageKind !== 'legal'): ?><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5J3SB63C" height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript><?php endif; ?>
 <a class="skip-link" href="#main">Saltar al contenido</a>
